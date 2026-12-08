@@ -1,0 +1,30 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build
+build/
+dist/
+*.exe.bak
+
+# IDE
+.vscode/
+.idea/
+*.suo
+
+# Secrets
+.env
+*.key
+id_rsa*
